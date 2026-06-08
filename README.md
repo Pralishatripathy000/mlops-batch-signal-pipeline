@@ -1,3 +1,8 @@
+<p align="center">
+  <img width="1774" height="887" alt="c654e69e-6d76-4e04-a85d-4a9b6af7f2da" src="https://github.com/user-attachments/assets/7187b34c-f7ae-482c-8c39-e4b0a90f93ff" />
+
+</p>
+
 # MLOps Batch Signal Pipeline
 
 A reproducible, observable, and Dockerized batch-processing pipeline built in Python for generating simple trading-style signals from OHLCV market data.
